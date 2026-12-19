@@ -2,3 +2,4 @@
 
 | Català | Castellano | English |
 | --- | --- | --- |
+| Data Validesa | Fecha de Validez | Validity Date |
