@@ -2,5 +2,5 @@
 
 | Català | Castellano | English |
 | --- | --- | --- |
-| Data Validesa | Fecha de Validez | Validity Date |
+| Confirmación de Salida | Confirmación de Salida | Departure Confirmation |
 | Muelle de carga | Muelles de carga | Loading dock |
