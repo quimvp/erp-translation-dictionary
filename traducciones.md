@@ -3,6 +3,7 @@
 | Català | Castellano | English | Calidad |
 | --- | --- | --- | --- |
 | Balanç de Situació | Balance de Situación | Balance Sheet | 4 |
+| Carpeta de Sortida | Carpeta de Salida | Outbox | 0 |
 | Confirmació de Sortida | Confirmación de Salida | Departure Confirmation | 5 |
 | Data de validesa de la recollida | Fecha validez recogida | Pick Up validity date | 0 |
 | Data de validesa del certificado | Fecha de validez del certificado | Certificate validity date | 0 |
