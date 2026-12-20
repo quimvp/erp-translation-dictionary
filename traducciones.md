@@ -11,7 +11,7 @@
 | Interfície per a Power BI | Interfaces para Power BI | Interfaces for Power BI | 0 |
 | Marge Comptable | Margen Contable | Accounting Profit | 0 |
 | Marge Operatiu | Margen Operativo | File Profit | 0 |
-| Muelle de carga | Muelles de carga | Loading dock | 0 |
+| Moll de càrrega | Muelles de carga | Loading dock | 0 |
 | Oferta de consolidat marítim FCL | Oferta de consolidado marítimo FCL | FCL Sea Consolidation Offer | 0 |
 | Operacions Actives | Operaciones Activas | Active Files | 0 |
 | Pèrdues i Guanys | Pérdidas y Ganancias | Profit and Loss Account | 0 |
