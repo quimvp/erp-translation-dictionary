@@ -7,3 +7,4 @@
 | Interfaces para Power BI | Interfaces para Power BI | Interfaces for Power BI |
 | Marge Operatiu | Margen Operativo | Operating Margin |
 | Muelle de carga | Muelles de carga | Loading dock |
+| Operacions Actives | Operaciones Activas | Active Files |
