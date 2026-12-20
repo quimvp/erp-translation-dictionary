@@ -3,6 +3,7 @@
 | Català | Castellano | English |
 | --- | --- | --- |
 | Confirmación de Salida | Confirmación de Salida | Departure Confirmation |
+| Data de validesa de la recollida | Fecha validez recogida | Pick Up validity date |
 | Genera PDF a la Operació | Generar PDF de la Operación | Generate PDF for File |
 | Interfaces para Power BI | Interfaces para Power BI | Interfaces for Power BI |
 | Marge Comptable | Margen Contable | Accounting Profit |
