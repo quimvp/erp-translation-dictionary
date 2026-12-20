@@ -1,18 +1,18 @@
 # Diccionari ERP · CA / ES / EN
 
-| Català | Castellano | English |
-| --- | --- | --- |
-| Balanç de Situació | Balance de Situación | Balance Sheet |
-| Confirmació de Sortida | Confirmación de Salida | Departure Confirmation |
-| Data de validesa de la recollida | Fecha validez recogida | Pick Up validity date |
-| Data de validesa del certificado | Fecha de validez del certificado | Certificate validity date |
-| Genera PDF a la Operació | Generar PDF de la Operación | Generate PDF for File |
-| Genera PDF de l'Expediente de Duanes | Generar PDF del Expediente de Aduanas | Generate PDF for Customs File |
-| Interfície per a Power BI | Interfaces para Power BI | Interfaces for Power BI |
-| Marge Comptable | Margen Contable | Accounting Profit |
-| Marge Operatiu | Margen Operativo | File Profit |
-| Muelle de carga | Muelles de carga | Loading dock |
-| Oferta de consolidat marítim FCL | Oferta de consolidado marítimo FCL | FCL Sea Consolidation Offer |
-| Operacions Actives | Operaciones Activas | Active Files |
-| Pèrdues i Guanys | Pérdidas y Ganancias | Profit and Loss Account |
-| Recollida Container Buit | Recogida de Contenedor Vacío | Empty Container Pickup |
+| Català | Castellano | English | Calidad |
+| --- | --- | --- | --- |
+| Balanç de Situació | Balance de Situación | Balance Sheet | 4 |
+| Confirmació de Sortida | Confirmación de Salida | Departure Confirmation | 0 |
+| Data de validesa de la recollida | Fecha validez recogida | Pick Up validity date | 0 |
+| Data de validesa del certificado | Fecha de validez del certificado | Certificate validity date | 0 |
+| Genera PDF a la Operació | Generar PDF de la Operación | Generate PDF for File | 0 |
+| Genera PDF de l'Expediente de Duanes | Generar PDF del Expediente de Aduanas | Generate PDF for Customs File | 0 |
+| Interfície per a Power BI | Interfaces para Power BI | Interfaces for Power BI | 0 |
+| Marge Comptable | Margen Contable | Accounting Profit | 0 |
+| Marge Operatiu | Margen Operativo | File Profit | 0 |
+| Muelle de carga | Muelles de carga | Loading dock | 0 |
+| Oferta de consolidat marítim FCL | Oferta de consolidado marítimo FCL | FCL Sea Consolidation Offer | 0 |
+| Operacions Actives | Operaciones Activas | Active Files | 0 |
+| Pèrdues i Guanys | Pérdidas y Ganancias | Profit and Loss Account | 0 |
+| Recollida Container Buit | Recogida de Contenedor Vacío | Empty Container Pickup | 0 |
