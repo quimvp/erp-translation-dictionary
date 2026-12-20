@@ -8,4 +8,5 @@
 | Marge Comptable | Margen Contable | Accounting Profit |
 | Marge Operatiu | Margen Operativo | File Profit |
 | Muelle de carga | Muelles de carga | Loading dock |
+| Oferta de consolidat marítim FCL | Oferta de consolidado marítimo FCL | FCL Sea Consolidation Offer |
 | Operacions Actives | Operaciones Activas | Active Files |
