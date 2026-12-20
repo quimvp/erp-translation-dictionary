@@ -7,6 +7,7 @@
 | Data de validesa de la recollida | Fecha validez recogida | Pick Up validity date |
 | Data de validesa del certificado | Fecha de validez del certificado | Certificate validity date |
 | Genera PDF a la Operació | Generar PDF de la Operación | Generate PDF for File |
+| Genera PDF de l'Expediente de Duanes | Generar PDF del Expediente de Aduanas | Generate PDF for Customs File |
 | Interfície per a Power BI | Interfaces para Power BI | Interfaces for Power BI |
 | Marge Comptable | Margen Contable | Accounting Profit |
 | Marge Operatiu | Margen Operativo | File Profit |
