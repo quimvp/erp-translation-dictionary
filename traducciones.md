@@ -11,7 +11,7 @@
 | Genera PDF a la Operació | Generar PDF de la Operación | Generate PDF for File | 0 |
 | Genera PDF de l'Expediente de Duanes | Generar PDF del Expediente de Aduanas | Generate PDF for Customs File | 0 |
 | Interfície per a Power BI | Interfaces para Power BI | Interfaces for Power BI | 0 |
-| Marge Comptable | Margen Contable | Accounting Profit | 0 |
+| Marge Comptable | Margen Contable | Accounting Profit | 5 |
 | Marge Operatiu | Margen Operativo | File Profit | 0 |
 | Moll de càrrega | Muelles de carga | Loading dock | 0 |
 | Moll de càrrega | Muelle de carga | Loading dock | 0 |
