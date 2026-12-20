@@ -2,6 +2,7 @@
 
 | Català | Castellano | English |
 | --- | --- | --- |
+| Balanç de Situació | Balance de Situación | Balance Sheet |
 | Confirmación de Salida | Confirmación de Salida | Departure Confirmation |
 | Data de validesa de la recollida | Fecha validez recogida | Pick Up validity date |
 | Genera PDF a la Operació | Generar PDF de la Operación | Generate PDF for File |
