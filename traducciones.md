@@ -17,6 +17,7 @@
 | Moll de càrrega | Muelles de carga | Loading dock | 0 |
 | Moll de càrrega | Muelle de carga | Loading dock | 0 |
 | Oferta de consolidat marítim FCL | Oferta de consolidado marítimo FCL | FCL Sea Consolidation Offer | 0 |
+| Opcionalment, es recomana crear un **Esdeveniment d'Empresa** per notificar als usuaris responsables sempre que es produeixi un problema en enviar una factura o quan una factura estigui pendent d'enviament al SII. | Opcionalmente, se recomienda crear un **Evento de Empresa** para notificar a los usuarios responsables siempre que se produzca un problema al enviar una factura o cuando una factura esté pendiente de envío al SII. | Optionally, it is recommended to create a **Company Event** to notify the users responsible whenever an issue occurs while sending an invoice or when an invoice is still pending submission to the SII. | 0 |
 | Operacions Actives | Operaciones Activas | Active Files | 0 |
 | Pèrdues i Guanys | Pérdidas y Ganancias | Profit and Loss Account | 0 |
 | Recollida Container Buit | Recogida de Contenedor Vacío | Empty Container Pickup | 0 |
