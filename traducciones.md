@@ -3,6 +3,7 @@
 | Català | Castellano | English | Calidad |
 | --- | --- | --- | --- |
 | Balanç de Situació | Balance de Situación | Balance Sheet | 4 |
+| Biblioteca ObjectScript per a la gestió d'operacions | Biblioteca ObjectScript para la gestión de operaciones | ObjectScript Library for Operations Management | 0 |
 | Carpeta de Sortida | Carpeta de Salida | Outbox | 0 |
 | Confirmació de Sortida | Confirmación de Salida | Departure Confirmation | 5 |
 | Credencials d'Entrada | Credenciales de Entrada | Login Credentials | 0 |
